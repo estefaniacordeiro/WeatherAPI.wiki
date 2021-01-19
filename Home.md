@@ -6,9 +6,9 @@ The app will be a SPA (Single-Page Application) with HTML, CSS and Javascript an
 
 What are the main objectives in this project?
 
-● Obtain information from third-party APIS.
-● Improve your knowledge of HTML, CSS and Javascript.
-● Create simple user interfaces to interact with your application.
-● Learn more about how to integrate APIS and its interaction with the client.
-● Improve your skills in obtaining asynchronous information by using AJAX.
-● Structure a WEB project in a clear and orderly manner.
+* Obtain information from third-party APIS.
+* Improve your knowledge of HTML, CSS and Javascript.
+* Create simple user interfaces to interact with your application.
+* Learn more about how to integrate APIS and its interaction with the client.
+* Improve your skills in obtaining asynchronous information by using AJAX.
+* Structure a WEB project in a clear and orderly manner.
