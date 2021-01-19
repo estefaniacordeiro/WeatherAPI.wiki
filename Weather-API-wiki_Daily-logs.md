@@ -12,7 +12,8 @@ DÍA 1:
 
 DÍA 2:
 
-* Funcionalidad de mostrar por pantalla el día de la semana, la fecha y hora en la que se ha hecho la petición. 
-* Funcionalidad de mostrar por pantalla la temperatura que devuelve la respuesta de la llamada a la API. 
+* Issues resueltas: 
+     1. Funcionalidad de mostrar por pantalla el día de la semana, la fecha y hora en la que se ha hecho la petición. 
+     2. Funcionalidad de mostrar por pantalla la temperatura que devuelve la respuesta de la llamada a la API. 
 
 DÍA 3:
