@@ -5,6 +5,7 @@ In this project you will create a small web application capable of displaying da
 The app will be a SPA (Single-Page Application) with HTML, CSS and Javascript and it will design using a Mobile First strategy so that it is responsive and users can interact with it in any device size.
 
 What are the main objectives in this project?
+
 ● Obtain information from third-party APIS.
 ● Improve your knowledge of HTML, CSS and Javascript.
 ● Create simple user interfaces to interact with your application.
