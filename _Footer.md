@@ -1,1 +1,1 @@
-&copy 2021 · Froilán Olesti & Estefanía Cordeiro
+© 2021 · Froilán Olesti & Estefanía Cordeiro
