@@ -11,6 +11,7 @@ DÍA 1:
     3. Mostrar por pantalla el nombre de la ciudad devuelta en la respuesta de la llamada. Y crear la funcionalidad, de que muestre un mensaje de error en el caso de que el nombre de la ciudad no exista en esa API. 
 
 DÍA 2:
-
+    1. Funcionalidad de mostrar por pantalla el día de la semana, la fecha y hora en la que se ha hecho la petición. 
+    2. Funcionalidad de mostrar por pantalla la temperatura que devuelve la respuesta de la llamada a la API. 
 
 DÍA 3:
