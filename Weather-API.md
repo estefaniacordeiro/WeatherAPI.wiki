@@ -12,3 +12,6 @@ What are the main objectives in this project?
 * Learn more about how to integrate APIS and its interaction with the client.
 * Improve your skills in obtaining asynchronous information by using AJAX.
 * Structure a WEB project in a clear and orderly manner.
+
+
+This APP consists of entering the name of a city on the screen. (This name can be written in any language reoognized by API and its response is programmed to be in English). The API receives a request and send a response with data for each city. The data (name of the city, day weekend, date, temperature, sunrise and sunset time and direction and speed wind) is then displayed in the browser. An error will be displayed if the name entered doesn't match any city in the API. 
