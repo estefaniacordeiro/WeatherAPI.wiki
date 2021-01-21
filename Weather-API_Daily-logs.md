@@ -1,7 +1,7 @@
 DAY 1:
 
 * Pill analysis.
-* Investigation on the API.
+* Investigation of the API.
 * Organization of work by creating a kanban on github with its issues.
 * Issues that have been completed: 
     1. HTML and CSS basics.
